@@ -1,6 +1,3 @@
-# Sensor-alert-system-
-Python temperature sensor monitoring simulator, prep for Arduino integration
-
 # Sensor Alert System (Python Simulator)
 
 A Python program that simulates a temperature sensor monitoring system — reads a series of temperature values and classifies each one as **Normal**, **Warning**, or **Critical**, then reports a summary count.
