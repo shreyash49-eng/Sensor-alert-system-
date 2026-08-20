@@ -1,4 +1,4 @@
-readings = [45, 30, 70, 35, 53, 24, 36, 58, 64, 70]
+readings = [20, 30, 32, 35, 24, 45, 36, 28, 14, 40]
 
 normal_count = 0
 warning_count = 0
@@ -6,7 +6,7 @@ critical_count = 0
 
 for temp in readings:
    status = classify(temp)
-   print(f"{temp}°C -> {status})")
+   print(f"{temp}°C -> {status}")
    
    if status == "Normal":
       normal_count = normal_count + 1
