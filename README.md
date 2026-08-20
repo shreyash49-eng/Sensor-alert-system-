@@ -28,3 +28,16 @@ I'm a 1st-year BTech AI/ML student learning to build embedded/hardware-adjacent 
 - f-strings for formatted output
 
 ## Example output
+
+20°C -> Normal
+30°C -> Normal
+32°C -> Normal
+35°C -> Normal
+24°C -> Normal
+45°C -> Warning!
+36°C -> Normal
+28°C -> Normal
+14°C -> Normal
+40°C -> Warning!
+
+Summary: 8 Normal, 2 Warning!, O Critical!!!
