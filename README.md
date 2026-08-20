@@ -41,3 +41,9 @@ I'm a 1st-year BTech AI/ML student learning to build embedded/hardware-adjacent 
 40°C -> Warning!
 
 Summary: 8 Normal, 2 Warning!, O Critical!!!
+
+## Next steps
+
+- Replace simulated data with real readings from an Arduino temperature sensor
+- Add min/max/average temperature stats
+- Log readings to a file
